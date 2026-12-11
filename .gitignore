@@ -1,0 +1,33 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos compilados y cache de Python
+__pycache__/
+*.py[cod]
+
+# Cache y resultados de pruebas
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Configuracion local de editores
+.idea/
+.vscode/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archivos comprimidos
+*.zip
+*.rar
+
+# Clases de interfaz generadas con pyside6-uic
+/ui_generated/
+
+# Los archivos .ui de ui/, data/ y assets/ son versionables.
